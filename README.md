@@ -22,9 +22,20 @@ GitHub Actions 会自动运行 `resume/build.py` 并把两个页面组装部署�
 
 ## 本地预览
 
+首次使用先创建虚拟环境并安装依赖（`requirements.txt`）：
+
 ```bash
-pip install markdown
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+之后每次预览：
+
+```bash
 python resume/build.py
 open resume/_site/index.html     # 简历
 open macbook-lost-found/index.html  # 招领页
 ```
+
+`.venv/` 已被 `.gitignore` 忽略，不会提交到仓库。

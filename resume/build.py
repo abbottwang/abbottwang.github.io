@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把 resume.md 构建成静态网页 _site/index.html。
 
-依赖：pip install markdown
+依赖：pip install -r requirements.txt
 用法：python build.py
 """
 import html
@@ -407,5 +407,5 @@ if __name__ == "__main__":
     try:
         build()
     except ModuleNotFoundError as e:
-        print(f"缺少依赖：{e.name}，请先执行 pip install markdown", file=sys.stderr)
+        print(f"缺少依赖：{e.name}，请先执行 pip install -r requirements.txt", file=sys.stderr)
         sys.exit(1)
