@@ -10,7 +10,7 @@
 
 - `personal-page/` — 个人主页，简短介绍，模板内容在 `personal-page/index.html`。
 - `resume/` — 个人简历。内容在 `resume/resume.md`，由 `resume/build.py` 生成静态页。
-- `lost-found/` — MacBook 招领信息页，内容在 `lost-found/index.html`。
+- `lost-found/` — 失物招领，内容在 `lost-found/index.html`。
 
 ## 如何更新
 
