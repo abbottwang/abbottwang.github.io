@@ -46,8 +46,8 @@
     border: 1px solid var(--rule);
     border-radius: 6px;
     width: 100%;
-    max-width: 440px;
-    padding: clamp(28px, 8vw, 48px);
+    max-width: 480px;
+    padding: clamp(24px, 6vw, 40px);
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -66,11 +66,11 @@
   h1 {
     margin: 0;
     font-family: var(--font-display);
-    font-size: clamp(30px, 8vw, 42px);
-    line-height: 1.15;
+    font-size: clamp(22px, 6.4vw, 32px);
+    line-height: 1.2;
     font-weight: 700;
-    letter-spacing: 0.01em;
-    text-wrap: balance;
+    letter-spacing: 0;
+    white-space: nowrap;
   }
   .rule {
     border: 0;
@@ -83,27 +83,31 @@
     font-size: 17px;
     line-height: 1.7;
   }
-  .email-row {
+  .contact-list {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 14px;
+  }
+  .contact-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
   }
   .label {
     font-size: 12px;
     letter-spacing: 0.14em;
     color: var(--muted);
-    text-transform: uppercase;
   }
-  a.email {
+  .value {
     color: var(--accent);
     font-family: var(--font-mono);
     font-size: clamp(16px, 4.6vw, 20px);
     text-decoration: none;
     word-break: break-all;
   }
-  a.email:hover { text-decoration: underline; }
+  a.value:hover { text-decoration: underline; }
   @media (max-width: 400px) {
-    .card { padding: 28px 22px; }
+    .card { padding: 24px 20px; }
     .lead { font-size: 16px; }
   }
 </style>
@@ -113,7 +117,17 @@
   <div class="stamp">招领</div>
   <h1>汪宇的Macbook Pro</h1>
   <hr class="rule">
-  <p class="lead">拾到请联系<br><a class="email" href="mailto:nantheyu@qq.com">nantheyu@qq.com</a></p>
+  <p class="lead">拾到请联系</p>
+  <div class="contact-list">
+    <div class="contact-row">
+      <span class="label">邮箱</span>
+      <a class="value" href="mailto:nantheyu@qq.com">nantheyu@qq.com</a>
+    </div>
+    <div class="contact-row">
+      <span class="label">微信</span>
+      <span class="value">nantheyu</span>
+    </div>
+  </div>
 </main>
 </body>
 </html>
