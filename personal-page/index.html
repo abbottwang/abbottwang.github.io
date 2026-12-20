@@ -3,19 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>汪宇 · 个人主页</title>
-<meta name="description" content="汪宇的个人主页">
+<title>认识你自己</title>
+<meta name="description" content="认识你自己">
 <style>
   :root {
     --bg: #eaf0f4;
     --bg-deep: #dfe8ee;
-    --surface: #ffffff;
     --ink: #13212c;
-    --muted: #5a6b78;
-    --accent: #0b5a6b;
-    --accent-strong: #084553;
-    --accent-soft: #e6f2f4;
-    --rule: #d9e3e9;
     --font-display: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
     --font-body: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
     color-scheme: light;
@@ -24,13 +18,7 @@
     :root {
       --bg: #0d1419;
       --bg-deep: #0a1014;
-      --surface: #151f27;
       --ink: #e9eff2;
-      --muted: #9aabb6;
-      --accent: #6fc7d2;
-      --accent-strong: #93dbe3;
-      --accent-soft: #1b3037;
-      --rule: #293741;
       color-scheme: dark;
     }
   }
@@ -38,90 +26,24 @@
   body {
     margin: 0;
     min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
     color: var(--ink);
-    font-family: var(--font-body);
-    line-height: 1.8;
-    padding: 44px max(16px, env(safe-area-inset-left, 0px)) 56px max(16px, env(safe-area-inset-right, 0px));
+    font-family: var(--font-display);
+    padding: 40px max(16px, env(safe-area-inset-left, 0px)) 40px max(16px, env(safe-area-inset-right, 0px));
   }
-  .wrap { width: 100%; max-width: 760px; margin: 0 auto; }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 10px;
-    box-shadow: 0 1px 2px rgba(19, 33, 44, .04), 0 18px 45px -28px rgba(19, 33, 44, .35);
-    padding: clamp(26px, 5vw, 52px) clamp(20px, 5vw, 56px);
-  }
-  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
-  h1 {
+  p {
     margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(30px, 7vw, 42px);
-    letter-spacing: .06em;
-    line-height: 1.2;
+    font-size: clamp(24px, 6vw, 40px);
+    letter-spacing: 0.18em;
+    line-height: 1.4;
+    text-align: center;
   }
-  .role { color: var(--accent); font-size: clamp(15px, 3.2vw, 17px); font-weight: 600; }
-  .lede { margin: 18px 0 0; color: var(--muted); font-size: 15.5px; }
-  section { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--rule); }
-  h2 {
-    margin: 0 0 10px;
-    font-family: var(--font-display);
-    font-size: 17px;
-    letter-spacing: .14em;
-    color: var(--accent);
-  }
-  p { margin: 0 0 12px; }
-  p:last-child { margin-bottom: 0; }
-  ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
-  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--rule); }
-  a:hover { border-color: var(--accent); }
-  nav { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 6px; }
-  nav a {
-    display: inline-block;
-    background: var(--accent-soft);
-    color: var(--accent-strong);
-    border: 0;
-    border-radius: 4px;
-    padding: 5px 12px;
-    font-size: 14px;
-    font-weight: 600;
-  }
-  footer { margin-top: 26px; color: var(--muted); font-size: 12px; text-align: right; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <main class="card">
-    <header>
-      <h1>汪宇</h1>
-      <span class="role">数据开发工程师</span>
-    </header>
-    <p class="lede">这里写一句简短的自我介绍——例如你的所在城市、关注的方向，以及平时在做的事情。</p>
-
-    <section>
-      <h2>关于我</h2>
-      <p>这里是模板内容，可以直接修改：用两三句话介绍自己的背景、擅长的事情和工作之外的兴趣。</p>
-      <ul>
-        <li>熟悉数据仓库建设与维度建模，了解 Spark 性能优化</li>
-        <li>关注数据分析与 AI 工具在业务中的落地</li>
-        <li>喜欢把零散的信息整理成清楚好用的页面</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>页面导航</h2>
-      <nav>
-        <a href="../resume/">个人简历</a>
-        <a href="../lost-found/">MacBook 招领</a>
-      </nav>
-    </section>
-
-    <section>
-      <h2>联系方式</h2>
-      <p>邮箱：<a href="mailto:example@example.com">example@example.com</a></p>
-    </section>
-  </main>
-  <footer>由 GitHub Pages 托管</footer>
-</div>
+<p>认识你自己</p>
 </body>
 </html>
