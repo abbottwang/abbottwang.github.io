@@ -4,7 +4,7 @@
 
 - 个人主页：<https://abbottwang.github.io/personal-page/>
 - 个人简历：<https://abbottwang.github.io/resume/>
-- MacBook 招领：<https://abbottwang.github.io/lost-found/>
+- 失物招领：<https://abbottwang.github.io/lost-found/>
 
 不发布根路径主页（`https://abbottwang.github.io/` 会返回 404），只部署上述三个子页面：
 
