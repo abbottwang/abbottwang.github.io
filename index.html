@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MacBook 招领信息</title>
+<style>
+  /* 配色：暖纸底 + 墨色文字 + 朱红印章色；字体：宋体标题 + 无衬线正文 */
+  :root {
+    --bg: #f5f1e8;
+    --surface: #fffdf7;
+    --fg: #1f2328;
+    --muted: #5d5a52;
+    --accent: #a63a2a;
+    --rule: #d8d1c2;
+    --font-display: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+    --font-body: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #191817;
+      --surface: #22211f;
+      --fg: #f1ede4;
+      --muted: #b3ada0;
+      --accent: #e07a63;
+      --rule: #3a3834;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px max(16px, env(safe-area-inset-left, 0px)) 40px max(16px, env(safe-area-inset-right, 0px));
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    width: 100%;
+    max-width: 440px;
+    padding: clamp(28px, 8vw, 48px);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .stamp {
+    align-self: flex-start;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-family: var(--font-display);
+    font-size: 15px;
+    letter-spacing: 0.18em;
+    font-weight: 700;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(30px, 8vw, 42px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+  }
+  .rule {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 0;
+  }
+  .lead {
+    margin: 0;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .email-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .label {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  a.email {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: clamp(16px, 4.6vw, 20px);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  a.email:hover { text-decoration: underline; }
+  @media (max-width: 400px) {
+    .card { padding: 28px 22px; }
+    .lead { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="stamp">招领</div>
+  <h1>汪宇的Macbook Pro</h1>
+  <hr class="rule">
+  <p class="lead">拾到请联系<br><a class="email" href="mailto:nantheyu@qq.com">nantheyu@qq.com</a></p>
+</main>
+</body>
+</html>
