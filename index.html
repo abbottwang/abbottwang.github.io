@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>汪宇的网页</title>
+<style>
+  :root {
+    --bg: #eaf0f4;
+    --bg-deep: #dfe8ee;
+    --surface: #ffffff;
+    --ink: #13212c;
+    --muted: #5a6b78;
+    --accent: #0b5a6b;
+    --accent-strong: #084553;
+    --accent-soft: #e6f2f4;
+    --rule: #d9e3e9;
+    --font-display: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+    --font-body: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1419;
+      --bg-deep: #0a1014;
+      --surface: #151f27;
+      --ink: #e9eff2;
+      --muted: #9aabb6;
+      --accent: #6fc7d2;
+      --accent-strong: #93dbe3;
+      --accent-soft: #1b3037;
+      --rule: #293741;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.75;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px max(16px, env(safe-area-inset-left, 0px)) 40px max(16px, env(safe-area-inset-right, 0px));
+  }
+  .wrap { width: 100%; max-width: 760px; }
+  header { margin-bottom: 28px; }
+  h1 {
+    margin: 0 0 6px;
+    font-family: var(--font-display);
+    font-size: clamp(30px, 7vw, 42px);
+    letter-spacing: 0.06em;
+    line-height: 1.2;
+  }
+  .sub { margin: 0; color: var(--muted); font-size: 15px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+  }
+  a.card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .15s, transform .15s, box-shadow .15s;
+  }
+  a.card:hover, a.card:focus-visible {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -18px rgba(19, 33, 44, .45);
+    outline: none;
+  }
+  .tag {
+    align-self: flex-start;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    font-size: 12px;
+    letter-spacing: .12em;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.4;
+  }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .go { margin-top: 6px; color: var(--accent); font-size: 14px; font-weight: 600; }
+  footer { margin-top: 26px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>汪宇的网页</h1>
+    <p class="sub">个人页面与公开信息</p>
+  </header>
+  <div class="grid">
+    <a class="card" href="resume/">
+      <span class="tag">简历</span>
+      <h2>汪宇 · 数据开发工程师</h2>
+      <p>工作经历、项目经历与教育背景</p>
+      <span class="go">打开简历 →</span>
+    </a>
+    <a class="card" href="macbook-lost-found/">
+      <span class="tag">招领</span>
+      <h2>MacBook 招领信息</h2>
+      <p>拾到设备后的联系方式</p>
+      <span class="go">查看页面 →</span>
+    </a>
+  </div>
+  <footer>由 GitHub Pages 托管</footer>
+</div>
+</body>
+</html>
