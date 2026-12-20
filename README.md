@@ -1,12 +1,14 @@
 # 汪宇的网页
 
-线上地址：https://abbottwang.github.io/
+线上地址：
 
-包含两个页面：
+- 简历：<https://abbottwang.github.io/resume/>
+- MacBook 招领：<https://abbottwang.github.io/macbook-lost-found/>
+
+不发布根路径主页（`https://abbottwang.github.io/` 会返回 404），只部署上述两个页面：
 
 - `resume/` — 个人简历。内容在 `resume/resume.md`，由 `resume/build.py` 生成静态页。
 - `macbook-lost-found/` — MacBook 招领信息页，内容在 `macbook-lost-found/index.html`。
-- 根目录 `index.html` 是两个页面的导航入口。
 
 ## 如何更新
 
@@ -16,7 +18,7 @@
 git add -A && git commit -m "update website" && git push
 ```
 
-GitHub Actions 会自动运行 `resume/build.py` 并把三个页面组装部署到 GitHub Pages。
+GitHub Actions 会自动运行 `resume/build.py` 并把两个页面组装部署到 GitHub Pages。
 
 ## 本地预览
 
