@@ -3,14 +3,14 @@
 线上地址：
 
 - 个人主页：<https://abbottwang.github.io/personal-page/>
-- 简历：<https://abbottwang.github.io/resume/>
-- MacBook 招领：<https://abbottwang.github.io/macbook-lost-found/>
+- 个人简历：<https://abbottwang.github.io/resume/>
+- MacBook 招领：<https://abbottwang.github.io/lost-found/>
 
 不发布根路径主页（`https://abbottwang.github.io/` 会返回 404），只部署上述三个子页面：
 
 - `personal-page/` — 个人主页，简短介绍，模板内容在 `personal-page/index.html`。
 - `resume/` — 个人简历。内容在 `resume/resume.md`，由 `resume/build.py` 生成静态页。
-- `macbook-lost-found/` — MacBook 招领信息页，内容在 `macbook-lost-found/index.html`。
+- `lost-found/` — MacBook 招领信息页，内容在 `lost-found/index.html`。
 
 ## 如何更新
 
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 ```bash
 python resume/build.py
 open resume/_site/index.html     # 简历
-open macbook-lost-found/index.html  # 招领页
+open lost-found/index.html  # 招领页
 ```
 
 `.venv/` 已被 `.gitignore` 忽略，不会提交到仓库。

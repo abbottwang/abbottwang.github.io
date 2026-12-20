@@ -27,9 +27,9 @@ jobs:
         run: python resume/build.py
       - name: Assemble site
         run: |
-          mkdir -p _site/resume _site/macbook-lost-found _site/personal-page
+          mkdir -p _site/resume _site/lost-found _site/personal-page
           cp resume/_site/index.html _site/resume/index.html
-          cp macbook-lost-found/index.html _site/macbook-lost-found/index.html
+          cp lost-found/index.html _site/lost-found/index.html
           cp personal-page/index.html _site/personal-page/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
